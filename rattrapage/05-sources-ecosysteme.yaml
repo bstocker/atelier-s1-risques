@@ -1,0 +1,16 @@
+# Solution de rattrapage : exercice 5
+sources_de_risque:
+  - { id: SROV-01, source: Cybercriminel organisé, objectif: Détourner des paiements fournisseurs, motivation: 3, ressources: 2, activite: 3, retenu: true }
+  - { id: SROV-02, source: Groupe de rançongiciel, objectif: Extorquer une rançon en paralysant la logistique, motivation: 3, ressources: 3, activite: 3, retenu: true }
+  - { id: SROV-03, source: Revendeur de données, objectif: Voler et revendre les données fidélité, motivation: 2, ressources: 2, activite: 3, retenu: true }
+  - { id: SROV-04, source: Concurrent, objectif: Obtenir les conditions d'achat, motivation: 1, ressources: 2, activite: 1, retenu: false }
+  - { id: SROV-05, source: Salarié ou intervenant malveillant, objectif: Se venger après un départ, motivation: 2, ressources: 1, activite: 2, retenu: false }
+
+parties_prenantes:
+  PP-ORBIS:     { dependance: 4, penetration: 4, maturite: 1, confiance: 2 }   # 16 / 2 = 8,0 → danger
+  PP-KAPPA:     { dependance: 3, penetration: 3, maturite: 3, confiance: 3 }   #  9 / 9 = 1,0 → contrôle
+  PP-CAISSIO:   { dependance: 3, penetration: 4, maturite: 2, confiance: 2 }   # 12 / 4 = 3,0 → danger
+  PP-LOGIVIA:   { dependance: 3, penetration: 2, maturite: 2, confiance: 3 }   #  6 / 6 = 1,0 → contrôle
+  PP-BANQUE:    { dependance: 4, penetration: 1, maturite: 4, confiance: 4 }   #  4 / 16 = 0,25 → veille
+  PP-ADHERENTS: { dependance: 4, penetration: 3, maturite: 1, confiance: 3 }   # 12 / 3 = 4,0 → danger
+  PP-CLOUD:     { dependance: 3, penetration: 3, maturite: 4, confiance: 3 }   #  9 / 12 = 0,75 → veille

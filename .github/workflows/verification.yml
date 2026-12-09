@@ -1,0 +1,17 @@
+name: Vérification de l'atelier
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: make check
+        run: python outils/verifier.py --ci

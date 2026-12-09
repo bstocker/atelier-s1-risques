@@ -1,0 +1,26 @@
+# ============================================================================
+# Exercice 1 : valeurs métier (EBIOS RM, atelier 1) (≈ 15 min)
+# ----------------------------------------------------------------------------
+# Lisez docs/organisation-alcyon.md (sections 1, 2 et 4).
+# Une valeur métier est ce que l'organisation doit protéger : un PROCESSUS
+# ou une INFORMATION essentielle à sa mission. Pas un serveur !
+#
+# À faire : complétez la liste jusqu'à AU MOINS 4 valeurs métier.
+#   - id          : VM-01, VM-02, ...
+#   - nature      : processus | information
+#   - responsable : le rôle métier qui en répond (pas la DSI)
+# Le premier exemple est donné.
+# ============================================================================
+
+valeurs_metier:
+  - id: VM-01
+    nom: Payer les fournisseurs
+    nature: processus
+    description: De la facture fournisseur dans SAP au virement bancaire (≈ 1,2 Md€ par mois)
+    responsable: Directeur administratif et financier
+
+  # - id: VM-02
+  #   nom:
+  #   nature:
+  #   description:
+  #   responsable:

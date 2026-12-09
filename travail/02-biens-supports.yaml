@@ -1,0 +1,28 @@
+# ============================================================================
+# Exercice 2 : biens supports (EBIOS RM, atelier 1) (≈ 15 min)
+# ----------------------------------------------------------------------------
+# Un bien support est un élément du SI (ou une personne, un prestataire, un local)
+# sur lequel reposent les valeurs métier. C'est lui que l'attaquant vise.
+#
+# À faire :
+#   - au moins 8 biens supports ;
+#   - chaque valeur métier de l'exercice 1 doit reposer sur au moins 1 bien support ;
+#   - type parmi : serveur | application | reseau | identite | personne | prestataire | site | donnee
+#   - au moins 2 biens supports de type « identite » : les comptes sont des biens supports !
+# ============================================================================
+
+biens_supports:
+  - id: BS-01
+    nom: SAP-S4 (module comptabilité fournisseurs)
+    type: application
+    valeurs_metier: [VM-01]
+
+  - id: BS-02
+    nom: Comptes d'administration de domaine (AD-GROUPE)
+    type: identite
+    valeurs_metier: [VM-01]   # complétez : de quelles autres valeurs métier dépendent-ils ?
+
+  # - id: BS-03
+  #   nom:
+  #   type:
+  #   valeurs_metier: []

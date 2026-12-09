@@ -1,0 +1,45 @@
+# Solution de rattrapage : exercice 6
+scenarios:
+  - id: SS-01
+    source: SROV-01
+    parties_prenantes: [PP-ORBIS]
+    evenement_redoute: ER-01
+    chemin: >
+      Le cybercriminel achète ou devine les identifiants d'un intervenant Orbis, entre par le VPN
+      sans MFA, utilise ses droits d'administration de domaine pour atteindre PASSERELLE-BANQUE
+      et modifie les IBAN des fichiers de virement.
+    gravite: 3
+    vraisemblance: 4
+    residuel: { gravite: 3, vraisemblance: 1 }
+  - id: SS-02
+    source: SROV-02
+    parties_prenantes: [PP-CAISSIO, PP-ADHERENTS]
+    evenement_redoute: ER-02
+    chemin: >
+      Le groupe de rançongiciel compromet un poste de magasin par hameçonnage ou l'outil de
+      télémaintenance de Caissio, remonte jusqu'à l'AD unique, puis chiffre le WMS et les caisses.
+    gravite: 4
+    vraisemblance: 3
+    residuel: { gravite: 3, vraisemblance: 2 }
+  - id: SS-03
+    source: SROV-03
+    parties_prenantes: [PP-CLOUD]
+    evenement_redoute: ER-04
+    chemin: >
+      Le revendeur trouve une clé de compte de service du projet FIDELITE dans un dépôt de code
+      ou une politique IAM trop large, puis exporte la table des porteurs de carte.
+    gravite: 3
+    vraisemblance: 2
+    residuel: { gravite: 3, vraisemblance: 1 }
+
+mesures:
+  - { id: M-01, scenario: SS-01, mesure: MFA obligatoire sur VPN-PRESTA, cible: BS-04, csf: PR, domaine: IAM }
+  - { id: M-02, scenario: SS-01, mesure: Enrôler tous les comptes d'administration Orbis dans le coffre avec accès via bastion et approbation, cible: PP-ORBIS, csf: PR, domaine: PAM }
+  - { id: M-03, scenario: SS-01, mesure: Processus de départ prestataire et recertification trimestrielle des comptes, cible: BS-05, csf: PR, domaine: IGA }
+  - { id: M-04, scenario: SS-01, mesure: Envoyer les journaux VPN au SOC et alerter sur les connexions de nuit depuis l'étranger, cible: BS-04, csf: DE, domaine: SOC }
+  - { id: M-05, scenario: SS-02, mesure: Modèle en tiers de l'AD et séparation des comptes d'administration, cible: BS-02, csf: PR, domaine: zero-trust }
+  - { id: M-06, scenario: SS-02, mesure: Télémaintenance Caissio via bastion avec comptes nominatifs, cible: PP-CAISSIO, csf: PR, domaine: PAM }
+  - { id: M-07, scenario: SS-02, mesure: Sauvegardes hors ligne du WMS et exercice de reprise annuel, cible: BS-06, csf: RC, domaine: continuite }
+  - { id: M-08, scenario: SS-02, mesure: Sensibilisation au hameçonnage des équipes magasin, cible: PP-ADHERENTS, csf: PR, domaine: sensibilisation }
+  - { id: M-09, scenario: SS-03, mesure: Fédération d'identité de charge de travail au lieu des clés de compte de service, cible: BS-10, csf: PR, domaine: cloud }
+  - { id: M-10, scenario: SS-03, mesure: Détection de secrets dans les dépôts et les pipelines, cible: BS-08, csf: DE, domaine: devsecops }

@@ -1,0 +1,15 @@
+# Solution de rattrapage : exercice 4 (les explications s'affichent avec make check)
+constats:
+  C01: { csf: GV, iso: organisationnel }
+  C02: { csf: ID, iso: organisationnel }
+  C03: { csf: PR, iso: technologique }
+  C04: { csf: PR, iso: technologique }
+  C05: { csf: DE, iso: technologique }
+  C06: { csf: PR, iso: organisationnel }
+  C07: { csf: PR, iso: organisationnel }
+  C08: { csf: RS, iso: organisationnel }
+  C09: { csf: RC, iso: organisationnel }
+  C10: { csf: PR, iso: personnes }
+  C11: { csf: GV, iso: organisationnel }
+  C12: { csf: ID, iso: technologique }
+  C13: { csf: PR, iso: physique }

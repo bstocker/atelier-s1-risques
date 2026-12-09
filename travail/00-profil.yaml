@@ -1,0 +1,50 @@
+# ============================================================================
+# Exercice 0 : mon profil et mes attentes (≈ 20 min)
+# ----------------------------------------------------------------------------
+# Remplissez ce fichier, puis lancez `make check` dans le terminal.
+# Vos réponses orientent la préparation des séances de février.
+# Elles ne sont pas notées. Soyez francs !
+#
+# Échelles :  niveau  0 = je découvre   1 = notions   2 = je pratique   3 = je pourrais l'enseigner
+#             interet 0 = pas utile à mon poste ... 3 = indispensable à mon poste
+# ============================================================================
+
+nom: ""                 # Prénom Nom
+poste: ""               # Intitulé de votre poste à la STIME
+equipe: ""              # Équipe / direction
+outils_quotidien: []    # Ex. : ["ServiceNow", "Ping AM", "SAP GRC", "GitLab"]
+
+themes:
+  # Une ligne par séance du syllabus. Remplacez les null par un entier.
+  S1_gouvernance_risques:   { niveau: null, interet: null }
+  S2_iam_cycle_de_vie:      { niveau: null, interet: null }
+  S3_authentification_sso:  { niveau: null, interet: null }
+  S4_iga_habilitations:     { niveau: null, interet: null }
+  S5_pam_bastion:           { niveau: null, interet: null }
+  S6_ad_zero_trust:         { niveau: null, interet: null }
+  S7_cloud_api_secrets:     { niveau: null, interet: null }
+  S8_devsecops:             { niveau: null, interet: null }
+  S9_soc_reponse_incident:  { niveau: null, interet: null }
+  S10_architecture:         { niveau: null, interet: null }
+
+# Vote de priorisation : répartissez EXACTEMENT 10 points entre les thèmes
+# qui comptent le plus pour vous (0 autorisé). La somme doit faire 10.
+vote:
+  S1_gouvernance_risques: 0
+  S2_iam_cycle_de_vie: 0
+  S3_authentification_sso: 0
+  S4_iga_habilitations: 0
+  S5_pam_bastion: 0
+  S6_ad_zero_trust: 0
+  S7_cloud_api_secrets: 0
+  S8_devsecops: 0
+  S9_soc_reponse_incident: 0
+  S10_architecture: 0
+
+questions:
+  # Réponses libres, quelques lignes suffisent. Ne citez ni mot de passe ni donnée nominative.
+  irritant_acces: ""           # Un irritant lié aux accès ou aux habilitations dans votre quotidien
+  processus_habilitation: ""   # Quel processus d'habilitation pose problème aujourd'hui ?
+  kpi_suivis: ""               # Quels KPI sécurité / IAG sont suivis ou demandés ?
+  pam_bastion: ""              # Quel bastion / PAM est en place, pour quels usages ?
+  cas_a_traiter: ""            # Un cas concret (anonymisé) que vous aimeriez traiter en formation

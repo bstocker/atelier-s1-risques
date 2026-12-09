@@ -1,0 +1,38 @@
+# ============================================================================
+# Exercice 6 : scénarios stratégiques et mesures (EBIOS RM, atelier 3) (≈ 25 min)
+# ----------------------------------------------------------------------------
+# Un scénario stratégique raconte, à haut niveau, comment une source de risque
+# atteint un événement redouté, souvent EN PASSANT PAR une partie prenante.
+#
+# À faire, en autonomie :
+#   - au moins 2 scénarios ; au moins 1 passe par un prestataire ;
+#   - chaque couple SR/OV retenu est couvert par un scénario ;
+#   - gravite = celle de l'événement redouté visé ; vraisemblance de 1 à 4 ;
+#   - au moins 2 mesures par scénario, chacune avec :
+#       cible   : un ID de partie prenante (PP-...) ou de bien support (BS-...)
+#       csf     : GV | ID | PR | DE | RS | RC
+#       domaine : gouvernance | IAM | IGA | PAM | zero-trust | cloud | devsecops | SOC | sensibilisation | continuite
+#   - le risque résiduel (après mesures) ne dépasse jamais le risque initial,
+#     et diminue pour au moins un scénario.
+#
+# Ensuite : `make carte` produit livrables/cartographie-risques.md (votre livrable fil rouge).
+# ============================================================================
+
+scenarios:
+  # - id: SS-01
+  #   source: SROV-01
+  #   parties_prenantes: [PP-...]
+  #   evenement_redoute: ER-..
+  #   chemin: >
+  #     Le cybercriminel ... puis ... afin de ...
+  #   gravite:
+  #   vraisemblance:
+  #   residuel: { gravite: , vraisemblance: }
+
+mesures:
+  # - id: M-01
+  #   scenario: SS-01
+  #   mesure:
+  #   cible:
+  #   csf:
+  #   domaine:

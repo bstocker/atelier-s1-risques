@@ -1,0 +1,37 @@
+# Solution de rattrapage : exercice 3
+evenements_redoutes:
+  - id: ER-01
+    valeur_metier: VM-01
+    critere: I
+    description: Des virements fournisseurs sont détournés vers des IBAN frauduleux
+    impacts: [financier, juridique, image]
+    gravite: 3
+    justification: Plusieurs M€ par fichier (2,4 M€ évités de justesse), litiges fournisseurs, presse
+  - id: ER-02
+    valeur_metier: VM-02
+    critere: D
+    description: Le WMS est chiffré par un rançongiciel, les entrepôts s'arrêtent plusieurs jours
+    impacts: [financier, operationnel, image]
+    gravite: 4
+    justification: Ruptures dans 2 850 magasins, pertes de produits frais, > 50 M€ sur une semaine
+  - id: ER-03
+    valeur_metier: VM-03
+    critere: D
+    description: Les caisses sont indisponibles dans de nombreux magasins
+    impacts: [financier, operationnel, image]
+    gravite: 3
+    justification: Fermeture de magasins le temps de la remise en service, impact national
+  - id: ER-04
+    valeur_metier: VM-04
+    critere: C
+    description: Les données des 11 millions de porteurs de carte sont exfiltrées et publiées
+    impacts: [juridique, image, financier]
+    gravite: 3
+    justification: Notification CNIL et clients, amende RGPD jusqu'à 4 % du CA, atteinte durable à l'image
+  - id: ER-05
+    valeur_metier: VM-05
+    critere: C
+    description: Les conditions d'achat négociées sont divulguées à des concurrents
+    impacts: [financier, juridique]
+    gravite: 2
+    justification: Affaiblit les négociations annuelles, sans impact client direct

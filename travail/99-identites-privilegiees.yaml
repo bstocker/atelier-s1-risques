@@ -1,0 +1,26 @@
+# ============================================================================
+# Pour aller plus loin : cartographier les identités à privilèges (facultatif)
+# ----------------------------------------------------------------------------
+# L'incident d'Alcyon part d'un compte à privilèges oublié. Dressez l'inventaire
+# des identités à privilèges que vous déduisez du document (et de votre expérience).
+#
+# À faire :
+#   - au moins 8 identités ;
+#   - type parmi : humain-interne | humain-prestataire | service | technique | agent-ia | bris-de-glace
+#   - au moins 1 agent-ia (pensez à ASSISTANT-IA) et 1 compte bris-de-glace ;
+#   - proprietaire : une personne ou un rôle, ou null s'il n'y en a pas (c'est un constat !) ;
+#   - derniere_revue : date AAAA-MM-JJ, ou null si jamais revu.
+#
+# `make check` calcule 4 indicateurs : ce sont les KPI PAM / IAG que nous
+# retrouverons en séances 4 à 7.
+# ============================================================================
+
+identites:
+  - id: ID-01
+    nom: adm-orbis-jlemaire
+    type: humain-prestataire
+    systemes: [AD-GROUPE, VPN-PRESTA]
+    proprietaire: null
+    mfa: false
+    dans_coffre: false
+    derniere_revue: null

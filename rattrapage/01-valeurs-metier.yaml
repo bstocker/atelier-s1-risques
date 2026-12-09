@@ -1,0 +1,27 @@
+# Solution de rattrapage : exercice 1
+valeurs_metier:
+  - id: VM-01
+    nom: Payer les fournisseurs
+    nature: processus
+    description: De la facture fournisseur dans SAP au virement bancaire (≈ 1,2 Md€ par mois)
+    responsable: Directeur administratif et financier
+  - id: VM-02
+    nom: Approvisionner les magasins
+    nature: processus
+    description: Commandes, préparation en entrepôt et transport vers 2 850 points de vente
+    responsable: Directeur supply chain
+  - id: VM-03
+    nom: Encaisser en magasin
+    nature: processus
+    description: Passage en caisse, paiement et remises fidélité
+    responsable: Directeur des opérations magasins
+  - id: VM-04
+    nom: Données des porteurs de carte fidélité
+    nature: information
+    description: 11 millions de clients, données personnelles et historique d'achat
+    responsable: Directeur marketing client (avec le DPO)
+  - id: VM-05
+    nom: Référentiel fournisseurs (IBAN et conditions d'achat)
+    nature: information
+    description: Coordonnées bancaires et tarifs négociés des fournisseurs
+    responsable: Directeur des achats

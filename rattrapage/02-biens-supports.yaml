@@ -1,0 +1,12 @@
+# Solution de rattrapage : exercice 2
+biens_supports:
+  - { id: BS-01, nom: SAP-S4 (comptabilité fournisseurs), type: application, valeurs_metier: [VM-01, VM-05] }
+  - { id: BS-02, nom: Comptes d'administration de domaine (AD-GROUPE), type: identite, valeurs_metier: [VM-01, VM-02, VM-03, VM-04, VM-05] }
+  - { id: BS-03, nom: PASSERELLE-BANQUE (serveur d'interface EBICS), type: serveur, valeurs_metier: [VM-01] }
+  - { id: BS-04, nom: VPN-PRESTA, type: reseau, valeurs_metier: [VM-01, VM-02] }
+  - { id: BS-05, nom: Comptes des intervenants prestataires (Orbis, Kappa), type: identite, valeurs_metier: [VM-01, VM-02, VM-05] }
+  - { id: BS-06, nom: WMS (gestion des entrepôts), type: application, valeurs_metier: [VM-02] }
+  - { id: BS-07, nom: Terminaux de caisse et télémaintenance Caissio, type: application, valeurs_metier: [VM-03] }
+  - { id: BS-08, nom: FIDELITE (BigQuery sur le cloud public), type: donnee, valeurs_metier: [VM-04] }
+  - { id: BS-09, nom: Intervenants d'Orbis Infogérance, type: prestataire, valeurs_metier: [VM-01, VM-02] }
+  - { id: BS-10, nom: Comptes de service et comptes techniques, type: identite, valeurs_metier: [VM-01, VM-02, VM-04] }

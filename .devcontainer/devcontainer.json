@@ -1,0 +1,19 @@
+{
+  "name": "Atelier S1 - Analyse de risque",
+  "image": "mcr.microsoft.com/devcontainers/python:1-3.12-bookworm",
+  "hostRequirements": { "cpus": 2 },
+  "postCreateCommand": "pip install --user -r requirements.txt",
+  "postAttachCommand": "clear && echo 'Bienvenue ! Commencez par lire README.md, puis tapez : make check'",
+  "customizations": {
+    "vscode": {
+      "extensions": ["redhat.vscode-yaml", "ms-python.python"],
+      "settings": {
+        "files.autoSave": "afterDelay",
+        "editor.tabSize": 2,
+        "workbench.startupEditor": "readme",
+        "markdown.preview.breaks": true
+      }
+    },
+    "codespaces": { "openFiles": ["README.md", "travail/00-profil.yaml"] }
+  }
+}

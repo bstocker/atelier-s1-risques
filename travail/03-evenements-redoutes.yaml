@@ -1,0 +1,27 @@
+# ============================================================================
+# Exercice 3 : événements redoutés et gravité (EBIOS RM, atelier 1) (≈ 20 min)
+# ----------------------------------------------------------------------------
+# Un événement redouté (ER) décrit ce qui peut arriver à une valeur métier :
+# atteinte à sa disponibilité (D), son intégrité (I) ou sa confidentialité (C).
+#
+# Échelle de gravité :
+#   1 = mineure      : gêne interne, sans impact client ni financier notable
+#   2 = significative: perte < 1 M€, impact local (quelques magasins)
+#   3 = grave        : perte de 1 à 50 M€, impact national, notification CNIL / ANSSI
+#   4 = critique     : perte > 50 M€ ou survie de l'enseigne en jeu
+#
+# À faire :
+#   - au moins 1 ER par valeur métier ;
+#   - critere parmi D | I | C ;
+#   - impacts parmi : financier | juridique | image | operationnel | humain ;
+#   - au moins un ER de gravité 3 ou 4, chaque gravité justifiée.
+# ============================================================================
+
+evenements_redoutes:
+  # - id: ER-01
+  #   valeur_metier: VM-01
+  #   critere: I
+  #   description: Des virements sont détournés vers des IBAN frauduleux
+  #   impacts: [financier, juridique]
+  #   gravite: 3
+  #   justification:

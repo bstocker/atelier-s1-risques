@@ -1,0 +1,28 @@
+# ============================================================================
+# Exercice 4 : socle de sécurité et référentiels (EBIOS RM, atelier 1) (≈ 15 min)
+# ----------------------------------------------------------------------------
+# Section 5 de docs/organisation-alcyon.md : l'audit a relevé 13 constats.
+# Rattachez chacun :
+#   - à une FONCTION du NIST CSF 2.0 :
+#       GV = Gouverner   ID = Identifier   PR = Protéger
+#       DE = Détecter    RS = Répondre     RC = Rétablir
+#   - à un THÈME de l'annexe A de l'ISO/IEC 27001:2022 :
+#       organisationnel (5.x) | personnes (6.x) | physique (7.x) | technologique (8.x)
+#
+# `make check` corrige cet exercice automatiquement et explique les écarts.
+# ============================================================================
+
+constats:
+  C01: { csf: "", iso: "" }
+  C02: { csf: "", iso: "" }
+  C03: { csf: "", iso: "" }
+  C04: { csf: "", iso: "" }
+  C05: { csf: "", iso: "" }
+  C06: { csf: "", iso: "" }
+  C07: { csf: "", iso: "" }
+  C08: { csf: "", iso: "" }
+  C09: { csf: "", iso: "" }
+  C10: { csf: "", iso: "" }
+  C11: { csf: "", iso: "" }
+  C12: { csf: "", iso: "" }
+  C13: { csf: "", iso: "" }

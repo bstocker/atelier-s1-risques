@@ -1,0 +1,45 @@
+# ============================================================================
+# Exercice 5 : sources de risque et écosystème (EBIOS RM, ateliers 2 et 3) (≈ 20 min)
+# ----------------------------------------------------------------------------
+# Partie A : couples source de risque / objectif visé (SR/OV)
+#   Qui pourrait attaquer Alcyon, et pour obtenir quoi ?
+#   motivation, ressources, activite : 1 (faible) à 3 (forte)
+#   retenu : true si le couple est pertinent (en général score ≥ 7)
+#   Au moins 3 couples, dont au moins 2 retenus.
+#
+# Partie B : menace des parties prenantes (section 3 du document)
+#   Notez chaque critère de 1 à 4 :
+#     dependance  : Alcyon a besoin d'elle pour fonctionner
+#     penetration : elle a des accès dans le SI d'Alcyon
+#     maturite    : sa maturité en cybersécurité
+#     confiance   : confiance dans ses intentions et ses pratiques
+#   Le niveau de menace est calculé :  (dependance × penetration) / (maturite × confiance)
+#   Zones : ≥ 2,5 danger   |   ≥ 1 contrôle   |   < 1 veille
+#   Évaluez les 7 parties prenantes.
+# ============================================================================
+
+sources_de_risque:
+  - id: SROV-01
+    source: Cybercriminel organisé
+    objectif: Détourner des paiements fournisseurs
+    motivation: 3
+    ressources: 2
+    activite: 3
+    retenu: true
+
+  # - id: SROV-02
+  #   source:
+  #   objectif:
+  #   motivation:
+  #   ressources:
+  #   activite:
+  #   retenu:
+
+parties_prenantes:
+  PP-ORBIS:     { dependance: null, penetration: null, maturite: null, confiance: null }
+  PP-KAPPA:     { dependance: null, penetration: null, maturite: null, confiance: null }
+  PP-CAISSIO:   { dependance: null, penetration: null, maturite: null, confiance: null }
+  PP-LOGIVIA:   { dependance: null, penetration: null, maturite: null, confiance: null }
+  PP-BANQUE:    { dependance: null, penetration: null, maturite: null, confiance: null }
+  PP-ADHERENTS: { dependance: null, penetration: null, maturite: null, confiance: null }
+  PP-CLOUD:     { dependance: null, penetration: null, maturite: null, confiance: null }
