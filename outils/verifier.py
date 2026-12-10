@@ -121,11 +121,11 @@ def ex0() -> Resultat:
     for t in THEMES:
         x = vote.get(t, 0)
         if not isinstance(x, int) or x < 0:
-            r.err(f"vote.{t} doit être un entier positif ou nul.")
+            r.err(f"vote.{t} : les points de priorité sont des entiers positifs ou nuls.")
         else:
             total += x
     if total != 10:
-        r.err(f"Le vote doit totaliser exactement 10 points (actuellement : {total}).")
+        r.err(f"vote : répartissez exactement 10 points de priorité entre les thèmes (total actuel : {total}).")
     q = d.get("questions") or {}
     remplies = sum(1 for v in q.values() if not vide(v))
     if remplies < 2:
