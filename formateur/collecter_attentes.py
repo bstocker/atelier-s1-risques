@@ -45,7 +45,7 @@ def main():
     data = [(d, p) for d, p in profils(sys.argv[1]) if p]
     n = len(data)
     print(f"# Synthèse des attentes ({n} réponses)\n")
-    print("| Thème | Niveau moyen (0-3) | Intérêt moyen (0-3) | Points de vote | Niveau min / max |")
+    print("| Thème | Niveau moyen (0-5) | Intérêt moyen (0-5) | Points de vote | Niveau min / max |")
     print("|---|---|---|---|---|")
     lignes = []
     for t in THEMES:

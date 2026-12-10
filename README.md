@@ -74,7 +74,7 @@ orientent le contenu des séances suivantes. Elles ne sont pas notées.
 <details><summary>💡 Indices</summary>
 
 - YAML est sensible à l'indentation : 2 espaces, jamais de tabulation.
-- `null` signifie « vide ». Remplacez-le par un entier : `{ niveau: 2, interet: 3 }`.
+- `null` signifie « vide ». Remplacez-le par un entier de 0 à 5 : `{ niveau: 2, interet: 4 }`.
 - Le vote doit totaliser exactement **10** points. Mettre tous ses points sur un seul thème est autorisé.
 </details>
 

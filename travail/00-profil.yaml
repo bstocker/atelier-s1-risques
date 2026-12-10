@@ -5,8 +5,10 @@
 # Vos réponses orientent la préparation des séances de février.
 # Elles ne sont pas notées. Soyez francs !
 #
-# Échelles :  niveau  0 = je découvre   1 = notions   2 = je pratique   3 = je pourrais l'enseigner
-#             interet 0 = pas utile à mon poste ... 3 = indispensable à mon poste
+# Échelles (entier de 0 à 5) :
+#   niveau  0 = je découvre   1 = j'en ai entendu parler   2 = notions
+#           3 = je pratique   4 = je maîtrise              5 = je pourrais l'enseigner
+#   interet 0 = pas utile à mon poste ... 5 = indispensable à mon poste
 # ============================================================================
 
 nom: ""                 # Prénom Nom

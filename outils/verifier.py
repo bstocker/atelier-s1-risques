@@ -112,9 +112,9 @@ def ex0() -> Resultat:
     themes = d.get("themes") or {}
     incomplets = [t for t in THEMES
                   if not all(isinstance((themes.get(t) or {}).get(k), int)
-                             and 0 <= (themes.get(t) or {}).get(k) <= 3 for k in ("niveau", "interet"))]
+                             and 0 <= (themes.get(t) or {}).get(k) <= 5 for k in ("niveau", "interet"))]
     if incomplets:
-        r.err(f"{len(incomplets)} thème(s) sans niveau ou intérêt valide (entier de 0 à 3), "
+        r.err(f"{len(incomplets)} thème(s) sans niveau ou intérêt valide (entier de 0 à 5), "
               f"par exemple {incomplets[0]}.")
     vote = d.get("vote") or {}
     total = 0
