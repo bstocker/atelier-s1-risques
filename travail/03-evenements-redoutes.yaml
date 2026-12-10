@@ -15,6 +15,9 @@
 #   - critere parmi D | I | C ;
 #   - impacts parmi : financier | juridique | image | operationnel | humain ;
 #   - au moins un ER de gravité 3 ou 4, chaque gravité justifiée.
+#
+# Syntaxe d'une liste : crochets et virgules, par exemple [financier, image].
+#   Une seule valeur : [financier]
 # ============================================================================
 
 evenements_redoutes:

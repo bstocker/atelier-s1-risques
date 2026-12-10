@@ -9,6 +9,9 @@
 #   - chaque valeur métier de l'exercice 1 doit reposer sur au moins 1 bien support ;
 #   - type parmi : serveur | application | reseau | identite | personne | prestataire | site | donnee
 #   - au moins 2 biens supports de type « identite » : les comptes sont des biens supports !
+#
+# Syntaxe d'une liste : crochets et virgules, par exemple [VM-01, VM-02].
+#   Une seule valeur : [VM-01]      Aucune valeur : []
 # ============================================================================
 
 biens_supports:
@@ -20,7 +23,7 @@ biens_supports:
   - id: BS-02
     nom: Comptes d'administration de domaine (AD-GROUPE)
     type: identite
-    valeurs_metier: [VM-01]   # complétez : de quelles autres valeurs métier dépendent-ils ?
+    valeurs_metier: [VM-01]   # complétez la liste, ex. [VM-01, VM-02, VM-03] : de quelles autres valeurs métier dépendent-ils ?
 
   # - id: BS-03
   #   nom:

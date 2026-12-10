@@ -9,7 +9,8 @@
 #   - type parmi : humain-interne | humain-prestataire | service | technique | agent-ia | bris-de-glace
 #   - au moins 1 agent-ia (pensez à ASSISTANT-IA) et 1 compte bris-de-glace ;
 #   - proprietaire : une personne ou un rôle, ou null s'il n'y en a pas (c'est un constat !) ;
-#   - derniere_revue : date AAAA-MM-JJ, ou null si jamais revu.
+#   - derniere_revue : date AAAA-MM-JJ, ou null si jamais revu ;
+#   - systemes : liste entre crochets, séparée par des virgules, ex. [AD-GROUPE, VPN-PRESTA].
 #
 # `make check` calcule 4 indicateurs : ce sont les KPI PAM / IAG que nous
 # retrouverons en séances 4 à 7.
