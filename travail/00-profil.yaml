@@ -29,11 +29,8 @@ themes:
   S9_soc_reponse_incident:  { niveau: null, interet: null }
   S10_architecture:         { niveau: null, interet: null }
 
-# Points de priorité : vous disposez de 10 points à répartir entre les thèmes
-# que vous voulez voir approfondir EN PRIORITÉ pendant la formation.
-# Plus vous mettez de points sur un thème, plus il compte pour vous.
-# Le total doit faire EXACTEMENT 10 ; les autres thèmes restent à 0.
-# Exemple : S5_pam_bastion: 5, S4_iga_habilitations: 3, S9_soc_reponse_incident: 2, le reste à 0.
+# Points de priorité : répartissez 10 points entre les thèmes à approfondir
+# en priorité (total = 10).
 vote:
   S1_gouvernance_risques: 0
   S2_iam_cycle_de_vie: 0
