@@ -6,8 +6,11 @@
 #   - à une FONCTION du NIST CSF 2.0 :
 #       GV = Gouverner   ID = Identifier   PR = Protéger
 #       DE = Détecter    RS = Répondre     RC = Rétablir
-#   - à un THÈME de l'annexe A de l'ISO/IEC 27001:2022 :
-#       organisationnel (5.x) | personnes (6.x) | physique (7.x) | technologique (8.x)
+#   - à un THÈME de l'annexe A de l'ISO/IEC 27001:2022, par son nom ou son numéro :
+#       organisationnel (ou 5.x) | personnes (ou 6.x) | physique (ou 7.x) | technologique (ou 8.x)
+#     Une mesure précise est aussi acceptée, ex. "5.19" ou "8.5".
+#
+# Exemple : C01: { csf: "GV", iso: "organisationnel" }  ou  C01: { csf: "GV", iso: "5.x" }
 #
 # `make check` corrige cet exercice automatiquement et explique les écarts.
 # ============================================================================

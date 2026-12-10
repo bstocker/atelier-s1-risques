@@ -271,7 +271,7 @@ def ex4() -> Resultat:
     bons = 0
     for c, (csf_ok, iso_ok, explication) in CORRIGE_SOCLE.items():
         v = rep.get(c) or {}
-        csf, iso = str(v.get("csf") or "").strip().upper(), str(v.get("iso") or "").strip().lower()
+        csf, iso = str(v.get("csf") or "").strip().upper(), normaliser_iso(v.get("iso"))
         if not csf or not iso:
             r.err(f"{c} : réponse incomplète.")
             continue
@@ -279,7 +279,7 @@ def ex4() -> Resultat:
             r.err(f"{c} : « {csf} » n'est pas une fonction du NIST CSF 2.0 (GV, ID, PR, DE, RS, RC).")
             continue
         if iso not in ISO:
-            r.err(f"{c} : « {iso} » n'est pas un thème ISO 27001 (organisationnel, personnes, physique, technologique).")
+            r.err(f"{c} : « {iso} » n'est pas un thème ISO 27001 (organisationnel, personnes, physique, technologique, ou 5.x à 8.x).")
             continue
         if csf in csf_ok and iso in iso_ok:
             bons += 1
@@ -297,6 +297,20 @@ def ex4() -> Resultat:
         if bons >= 11:
             r.erreurs.clear()  # 11/13 suffit pour valider : la classification comporte une part d'interprétation
     return r
+
+
+def normaliser_iso(valeur) -> str:
+    """Accepte le nom du thème ou son numéro de chapitre : « organisationnel », « 5 », « 5.x », « 5.9 », « A.5.9 »."""
+    texte = str(valeur if valeur is not None else "").strip().lower()
+    texte = texte.removeprefix("a.").removeprefix("a ")
+    chapitres = {"5": "organisationnel", "6": "personnes", "7": "physique", "8": "technologique"}
+    m = re.match(r"^([5-8])(\.|$)", texte)
+    if m:
+        return chapitres[m.group(1)]
+    synonymes = {"organisationnelle": "organisationnel", "organisationnelles": "organisationnel",
+                 "organisationnels": "organisationnel", "personne": "personnes",
+                 "physiques": "physique", "technologiques": "technologique"}
+    return synonymes.get(texte, texte)
 
 
 def menace(p: dict) -> float | None:
