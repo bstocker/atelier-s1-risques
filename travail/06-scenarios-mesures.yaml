@@ -8,14 +8,31 @@
 #   - au moins 2 scénarios ; au moins 1 passe par un prestataire ;
 #   - chaque couple SR/OV retenu est couvert par un scénario ;
 #   - gravite = celle de l'événement redouté visé ; vraisemblance de 1 à 4 ;
-#   - au moins 2 mesures par scénario, chacune avec :
-#       cible   : un ID de partie prenante (PP-...) ou de bien support (BS-...)
-#       csf     : GV | ID | PR | DE | RS | RC
-#       domaine : gouvernance | IAM | IGA | PAM | zero-trust | cloud | devsecops | SOC | sensibilisation | continuite
+#   - au moins 2 mesures par scénario ;
 #   - le risque résiduel (après mesures) ne dépasse jamais le risque initial,
 #     et diminue pour au moins un scénario.
 #
+# Champs d'un SCÉNARIO :
+#   id                : SS-01, SS-02, ...
+#   source            : l'ID d'un couple SR/OV de l'exercice 5 (SROV-...)
+#   parties_prenantes : liste des parties prenantes traversées, ex. [PP-ORBIS]
+#   evenement_redoute : l'ID de l'événement visé, exercice 3 (ER-...)
+#   chemin            : quelques phrases libres : qui fait quoi, par où il passe, pour obtenir quoi
+#   gravite           : la gravité de l'événement redouté (1 à 4)
+#   vraisemblance     : de 1 (peu vraisemblable) à 4 (quasi certain) AVANT mesures
+#   residuel          : gravité et vraisemblance APRÈS les mesures
+#
+# Champs d'une MESURE :
+#   id       : M-01, M-02, ...
+#   scenario : l'ID du scénario qu'elle traite (SS-...)
+#   mesure   : une phrase libre qui décrit l'action concrète à mettre en place,
+#              ex. "Imposer le MFA sur le VPN des prestataires"
+#   cible    : ce sur quoi porte la mesure : une partie prenante (PP-...) ou un bien support (BS-...)
+#   csf      : la fonction NIST CSF 2.0 de la mesure : GV | ID | PR | DE | RS | RC
+#   domaine  : gouvernance | IAM | IGA | PAM | zero-trust | cloud | devsecops | SOC | sensibilisation | continuite
+#
 # Listes : crochets et virgules, ex. parties_prenantes: [PP-ORBIS, PP-CAISSIO] ; une seule : [PP-ORBIS]
+# Texte : les guillemets sont conseillés dès que la phrase contient « : » ou « # ».
 #
 # Ensuite : `make carte` produit livrables/cartographie-risques.md (votre livrable fil rouge).
 # ============================================================================
@@ -32,9 +49,17 @@ scenarios:
   #   residuel: { gravite: , vraisemblance: }
 
 mesures:
+  # Exemple de mesure complète (à adapter à vos propres IDs) :
   # - id: M-01
   #   scenario: SS-01
-  #   mesure:
+  #   mesure: "Imposer le MFA sur le VPN des prestataires"
+  #   cible: BS-04
+  #   csf: PR
+  #   domaine: IAM
+  #
+  # - id: M-02
+  #   scenario:
+  #   mesure: ""
   #   cible:
   #   csf:
   #   domaine:
